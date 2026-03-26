@@ -1,3 +1,6 @@
+git clone < COLE_O_LINK_AQUI >
+cd aula - reforco - git
+
 console . log (" Fluxo Git c o n c l u d o com sucesso !") ;
 # 1. Avisa o Git para observar as mudancas
 git add .
